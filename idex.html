@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dolce & Cream</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-content">
+    <div class="logo">
+      <div class="logo-circle">D</div>
+      <span>Dolce & Cream</span>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#">Inicio</a>
+      <a href="#menu">Productos</a>
+      <a href="#about">Nosotros</a>
+      <a href="https://wa.me/573186163731" target="_blank" class="btn-whatsapp">
+        Pedir Ahora
+      </a>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <span class="badge">Solo bajo pedido</span>
+    <h1>El arte de la <br><span class="highlight">dulzura artesanal</span></h1>
+    <p>
+      Postres artesanales creados con pasión y los mejores ingredientes.
+      Galletas NY, Tortas Vascas y delicias Keto, horneadas exclusivamente para ti.
+    </p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/573186163731" target="_blank" class="btn-primary">
+        Pedir por WhatsApp
+      </a>
+      <a href="#menu" class="btn-outline">Ver Productos</a>
+    </div>
+  </div>
+</header>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="container grid-3">
+    <div class="feature">
+      <h3>⏱ Pedidos Anticipados</h3>
+      <p>Pide con 48h de anticipación</p>
+    </div>
+    <div class="feature">
+      <h3>🏆 Ingredientes Premium</h3>
+      <p>Solo los mejores ingredientes</p>
+    </div>
+    <div class="feature">
+      <h3>❤️ Hecho con Amor</h3>
+      <p>Cada postre es único y especial</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="menu" class="products container">
+  <h2>Nuestros Productos</h2>
+  <div class="grid-3">
+
+    <div class="card">
+      <span class="category">Galletas</span>
+      <h3>NY Cookies</h3>
+      <p>Galletas estilo Nueva York con chips de chocolate belga.</p>
+      <span class="price">$30.000</span>
+      <a href="https://wa.me/573186163731?text=Hola,%20quisiera%20pedir%20NY%20Cookies" target="_blank">Ordenar</a>
+    </div>
+
+    <div class="card">
+      <span class="category">Tortas</span>
+      <h3>Torta Vasca</h3>
+      <p>Tradicional pastel vasco con relleno cremoso de vainilla.</p>
+      <span class="price">$55.000</span>
+      <a href="https://wa.me/573186163731?text=Hola,%20quisiera%20pedir%20Torta%20Vasca" target="_blank">Ordenar</a>
+    </div>
+
+    <div class="card">
+      <span class="category">Brownies</span>
+      <h3>Brownies Premium</h3>
+      <p>Brownies intensos de chocolate con nueces.</p>
+      <span class="price">$35.000</span>
+      <a href="https://wa.me/573186163731?text=Hola,%20quisiera%20pedir%20Brownies%20Premium" target="_blank">Ordenar</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container">
+    <h2>Nuestra Filosofía</h2>
+    <p>
+      En Dolce & Cream creemos que cada postre debe ser una experiencia única.
+      Trabajamos solo bajo pedido para garantizar frescura absoluta y atención personalizada.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="logo-circle footer-logo">D</div>
+    <h3>Dolce & Cream</h3>
+    <p>Repostería hecha con amor</p>
+    <a href="https://wa.me/573186163731" target="_blank">318 616 3731</a>
+    <p class="copy">© 2025 Dolce & Cream</p>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
